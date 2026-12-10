@@ -9,6 +9,5 @@ class Solution:
         # Hint: subtract max(z) for numerical stability before computing exp
         # return np.round(your_answer, 4)
         # pass
-        max_ = np.max(z)
-        z = z - max_
+        z = z - np.max(z)
         return np.round(np.exp(z)/sum(np.exp(z)), 4)
