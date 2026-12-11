@@ -10,7 +10,8 @@ class Solution:
         # Hint: clip y_pred to [1e-7, 1 - 1e-7] to avoid log(0)
         # return round(your_answer, 4)
         # pass
-        y_pred = np.clip(y_pred, 1e-7, 1-1e-7)
+        eps = 1e-7
+        y_pred = np.clip(y_pred, eps, 1-eps)
 
         loss = -(y_true*np.log(y_pred) + (1-y_true)*np.log(1 - y_pred))
 
@@ -22,7 +23,8 @@ class Solution:
         # Hint: clip y_pred to [1e-7, 1 - 1e-7] to avoid log(0)
         # return round(your_answer, 4)
         # pass
-        y_pred = np.clip(y_pred, 1e-7, 1-1e-7)
+        eps = 1e-7
+        y_pred = np.clip(y_pred, eps, 1-eps)
 
         loss = np.sum(-y_true*np.log(y_pred), axis=1)
 
